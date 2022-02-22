@@ -1,4 +1,10 @@
-# Arena
+# Events
+## Trailer
+- holds and charges guns and receivers
+- power
+  - solar array / powerwall
+
+## Arena
 - obstacle options
   - blow-up
   - pop-up
@@ -19,6 +25,9 @@
         - damage inflicted
       - rival player
       - battery life
+- Match replay (requires UWB)
+  - animate player movement
+  - animate shots
 
 ## Rounds
 - team selection
