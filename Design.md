@@ -1,4 +1,5 @@
 # Events
+
 ## Trailer
 - holds and charges guns and receivers
 - power
@@ -11,7 +12,9 @@
 
 # Software
 
-## Spectator UI
+## Server
+
+### Spectator mode
 - Map
   - each player marked by color
 - Teams
@@ -29,12 +32,28 @@
   - animate player movement
   - animate shots
 
-## Rounds
+### Match setup
 - team selection
   - auto-balancing
   - manual
 
-## Shooting
+### Battle design
+- classes
+  - TF2 style medic
+- powers
+  - shield
+- modes
+  - capture the flag
+    - use a gun as a flag
+
+### During match
+- Damage resolution?
+  - Too slow probably?
+  - Could resolve "A shoots, B and C get hit"
+
+## Blaster software
+
+### Shooting
 - IR transmission
   - lens
 - IR receiver
@@ -44,15 +63,6 @@
   - visual confirmation on both
   - audio confirmation on both
   - damage based on accuracy?
-
-## Battle design
-- classes
-  - TF2 style medic
-- powers
-  - shield
-- modes
-  - capture the flag
-    - use a gun as a flag
 
 # Hardware
 
@@ -89,7 +99,10 @@
   - reload
 
 ## Targets (IR receivers)
-- vests or guns
+- pros of vests
+  - harder to hide / more realistic
+- pros of guns
+  - bidirectional communication
 - sound when hit
 
 # Resources
